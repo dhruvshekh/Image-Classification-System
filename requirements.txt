@@ -1,0 +1,12 @@
+# AI-Based Image Classification System - Python Dependencies
+# Tested on Python 3.14 (TensorFlow 2.22+ supports Python 3.10 - 3.14)
+
+tensorflow>=2.22.0
+streamlit>=1.40.0
+numpy>=2.0.0
+pandas>=2.2.0
+matplotlib>=3.9.0
+Pillow>=10.4.0
+scikit-learn>=1.5.0
+reportlab>=4.2.0
+websockets>=13.0

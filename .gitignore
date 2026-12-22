@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large dataset archive (>100 MB exceeds GitHub standard single-file limit).
+# Running `python train_model.py` automatically downloads CIFAR-10 and recreates it.
+dataset/cifar10_data.npz
